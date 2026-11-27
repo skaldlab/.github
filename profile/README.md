@@ -26,18 +26,18 @@ broad coverage, no per-seat pricing, and nothing leaves your repo.
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![Marketplace](https://img.shields.io/badge/Marketplace-Muninn-181717?logo=github)](https://github.com/marketplace/actions/muninn-security-scanner)
 
-One GitHub Action orchestrates eight best-in-class open-source scanners —
-**gitleaks, zizmor, actionlint, poutine, semgrep, osv-scanner, trivy, checkov** —
-normalizes their output into a single finding schema, and reports back as
-PR comments, SARIF, or JSON.
+One GitHub Action orchestrates nine best-in-class open-source scanners —
+**gitleaks, zizmor, actionlint, poutine, semgrep, osv-scanner, trivy, checkov,
+skillspector** — normalizes their output into a single finding schema, and
+reports back as PR comments, SARIF, or JSON.
 
 ```yaml
-- uses: skaldlab/muninn@v0.3.8
+- uses: skaldlab/muninn@v0.5.0
   with:
     token: ${{ secrets.GITHUB_TOKEN }}
 ```
 
-Secrets · SAST · CI/CD pipeline security · supply chain · dependencies · containers · IaC — in one line.
+Secrets · SAST · CI/CD pipeline security · supply chain · dependencies · containers · IaC · AI agent skills — in one line.
 
 ---
 
