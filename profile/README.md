@@ -32,7 +32,7 @@ skillspector** — normalizes their output into a single finding schema, and
 reports back as PR comments, SARIF, or JSON.
 
 ```yaml
-- uses: skaldlab/muninn@v0.5.0
+- uses: skaldlab/muninn@v0.5.1
   with:
     token: ${{ secrets.GITHUB_TOKEN }}
 ```
