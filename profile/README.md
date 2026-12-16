@@ -4,7 +4,7 @@
 
 ### Security tooling that fits how teams already ship.
 
-We build open-source security tools for the modern GitHub workflow —
+We build open-source security tools for GitHub, Bitbucket, and GitLab —
 broad coverage, no per-seat pricing, and nothing leaves your repo.
 
 [Website](https://skaldlab.dev) ·
@@ -26,10 +26,11 @@ broad coverage, no per-seat pricing, and nothing leaves your repo.
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![Marketplace](https://img.shields.io/badge/Marketplace-Muninn-181717?logo=github)](https://github.com/marketplace/actions/muninn-security-scanner)
 
-One GitHub Action orchestrates nine best-in-class open-source scanners —
-**gitleaks, zizmor, actionlint, poutine, semgrep, osv-scanner, trivy, checkov,
-skillspector** — normalizes their output into a single finding schema, and
-reports back as PR comments, SARIF, or JSON.
+One scanner for GitHub Actions, Bitbucket Pipelines, and GitLab CI —
+orchestrates nine best-in-class open-source tools (**gitleaks, zizmor,
+actionlint, poutine, semgrep, osv-scanner, trivy, checkov, skillspector**),
+normalizes their output into a single finding schema, and reports back as
+PR/MR comments, SARIF, or JSON.
 
 ```yaml
 - uses: skaldlab/muninn@v0.6.0
@@ -45,7 +46,7 @@ Secrets · SAST · CI/CD pipeline security · supply chain · dependencies · co
 
 - **Open source first** — AGPL-3.0 core, self-hostable, trust through transparency.
 - **Your code stays put** — scans run on your own runner; nothing is uploaded to us.
-- **CI/CD-native** — built for GitHub Actions, results land in the Security tab automatically.
+- **CI/CD-native** — GitHub Actions, Bitbucket Pipelines, and GitLab CI; comments and artifacts where you work.
 - **Zero config to start** — works out of the box, tune it later when you want to.
 
 ## The name
